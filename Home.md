@@ -1,4 +1,7 @@
 1:   网页只允许在微信打开
+
+***
+
 `    var ua = navigator.userAgent.toLowerCase();
     var isWeixin = ua.indexOf('micromessenger') != -1;
     var isAndroid = ua.indexOf('android') != -1;
